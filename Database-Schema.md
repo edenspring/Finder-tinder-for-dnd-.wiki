@@ -1,0 +1,1 @@
+![Database Schema](https://github.com/edenspring/Finder-tinder-for-dnd-/blob/main/Finder.rev2.png)
